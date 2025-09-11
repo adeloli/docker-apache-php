@@ -7,7 +7,7 @@ En el PDF se describe el procedimiento para crear un contenedor Docker que inclu
 
 ## 📑 Índice
 1. [Herramientas utilizadas](#herramientas-utilizadas)
-2. [Introducción](#introducción)
+2. [Introducción](#introduccion)
 3. [Instalaciones previas](#instalaciones-previas)
 4. [Procedimiento](#procedimiento)
 5. [Comprobaciones finales](#comprobaciones-finales)
@@ -137,4 +137,4 @@ sudo apt install debootstrap
 
 ---
 
-📂 Para ver el informe completo con capturas consulta el pdf [`Contenedor Docker básico.pdf`](./docs/Contenedor Docker básico.pdf).
+📂 Para ver el informe completo con capturas consulta el pdf [`Contenedor-Docker-básico.pdf`](./docs/Contenedor-Docker-basico.pdf).
