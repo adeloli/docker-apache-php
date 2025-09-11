@@ -3,6 +3,7 @@
 Este proyecto muestra cómo crear una imagen Docker básica con **Apache2** y **PHP**, incluyendo un **usuario personalizado** dentro del contenedor.
 
 En el PDF se describe el procedimiento para crear un contenedor Docker que incluye Apache2, PHP y un usuario personalizado. Se detallan las herramientas utilizadas, los pasos de instalación, la construcción de la imagen y las comprobaciones finales para validar el correcto funcionamiento del servidor web y del intérprete PHP dentro del contenedor.
+
 ---
 
 ## 📑 Índice
@@ -14,7 +15,7 @@ En el PDF se describe el procedimiento para crear un contenedor Docker que inclu
 
 ---
 
-## 🔧 Herramientas utilizadas
+## Herramientas utilizadas
 - Docker
 - Debian Bookworm
 - Apache2
@@ -23,17 +24,16 @@ En el PDF se describe el procedimiento para crear un contenedor Docker que inclu
 
 ---
 
-## 📝 Introducción
+## Introducción
 El objetivo es construir un contenedor que ejecute Apache con soporte para PHP y permita crear un usuario por defecto o personalizado durante la construcción de la imagen.
 
 ---
 
-## ⚙️ Instalaciones previas
+## Instalaciones previas
 ```bash
 sudo apt install -y docker.io
 sudo systemctl enable docker
 sudo apt install debootstrap
-```
 
 ---
 
