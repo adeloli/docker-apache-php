@@ -138,4 +138,4 @@ sudo apt install debootstrap
 
 ---
 
-Para ver el informe completo con capturas consulta el pdf [`Contenedor-Docker-básico.pdf`](./docs/Contenedor-Docker-basico.pdf).
+Para ver el informe completo con capturas consulta el pdf [`Contenedor-Docker-básico.pdf`](./docs/Contenedor-Docker-basico.pdf)
