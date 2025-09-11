@@ -1,4 +1,4 @@
-# 🚀 Docker Apache + PHP en Debian
+# Docker Apache + PHP en Debian
 
 Este proyecto muestra cómo crear una imagen Docker básica con **Apache2** y **PHP**, incluyendo un **usuario personalizado** dentro del contenedor.
 
@@ -6,7 +6,7 @@ En el PDF se describe el procedimiento para crear un contenedor Docker que inclu
 
 ---
 
-## 📑 Índice
+## Índice
 1. [Herramientas utilizadas](#herramientas-utilizadas)
 2. [Introduccion](#introduccion)
 3. [Instalaciones previas](#instalaciones-previas)
@@ -114,10 +114,10 @@ sudo apt install debootstrap
 ## Comprobaciones finales
 
 - Acceder a **Apache**:  
-  👉 http://localhost:8080
+  http://localhost:8080
 
 - Acceder a **PHP**:  
-  👉 http://localhost:8080/index.php
+  http://localhost:8080/index.php
 
 - **Comprobar usuario por defecto** dentro del contenedor:
   ```bash
@@ -138,4 +138,4 @@ sudo apt install debootstrap
 
 ---
 
-📂 Para ver el informe completo con capturas consulta el pdf [`Contenedor-Docker-básico.pdf`](./docs/Contenedor-Docker-basico.pdf).
+Para ver el informe completo con capturas consulta el pdf [`Contenedor-Docker-básico.pdf`](./docs/Contenedor-Docker-basico.pdf).
