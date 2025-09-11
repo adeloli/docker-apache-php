@@ -71,4 +71,4 @@ sudo systemctl enable docker
 
 ---
 
-📂 Para ver el informe completo con capturas consulta la carpeta [`/docs/Contenedor Docker básico.pdf`](./docs).
+📂 Para ver el informe completo con capturas consulta el pdf [`Contenedor Docker básico.pdf`](./docs/Contenedor Docker básico.pdf).
