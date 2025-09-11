@@ -15,7 +15,7 @@ En el PDF se describe el procedimiento para crear un contenedor Docker que inclu
 
 ---
 
-## Herramientas utilizadas
+## 🛠️ Herramientas utilizadas
 - Docker
 - Debian Bookworm
 - Apache2
@@ -24,16 +24,17 @@ En el PDF se describe el procedimiento para crear un contenedor Docker que inclu
 
 ---
 
-## Introducción
+## 📝 Introducción
 El objetivo es construir un contenedor que ejecute Apache con soporte para PHP y permita crear un usuario por defecto o personalizado durante la construcción de la imagen.
 
 ---
 
-## Instalaciones previas
+## ⚙️ Instalaciones previas
 ```bash
 sudo apt install -y docker.io
 sudo systemctl enable docker
 sudo apt install debootstrap
+```
 
 ---
 
